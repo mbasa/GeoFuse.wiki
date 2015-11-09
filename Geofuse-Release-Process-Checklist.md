@@ -81,4 +81,4 @@ git merge -ff develop
 ```
 
 - [ ] Draft and publish a new release on the Github [Release](https://github.com/mbasa/GeoFuse/releases) 
-  - This can gives you an idea of what to write: (some prose and I copy/pasted the appropiate part of the news)
+  - some prose and  copy/pasted the appropriate part of the news)
